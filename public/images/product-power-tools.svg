@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0F172A"/>
+  <rect x="68" y="68" width="1064" height="764" rx="38" fill="url(#bg)" stroke="rgba(255,255,255,0.14)"/>
+  <path d="M220 520L332 364H520L598 442L530 534H470L432 602H314L282 548L220 520Z" fill="#F59E0B"/>
+  <rect x="458" y="304" width="112" height="80" rx="18" fill="#E2E8F0"/>
+  <rect x="274" y="540" width="116" height="58" rx="20" fill="#CBD5E1"/>
+  <rect x="648" y="194" width="188" height="34" rx="17" fill="#F97316"/>
+  <rect x="648" y="256" width="334" height="18" rx="9" fill="#CBD5E1"/>
+  <rect x="648" y="294" width="282" height="18" rx="9" fill="#94A3B8"/>
+  <rect x="648" y="378" width="378" height="116" rx="24" fill="#111827" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="648" y="534" width="226" height="52" rx="26" fill="#F97316"/>
+  <text x="648" y="680" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="62" font-weight="700">Power Tools</text>
+  <defs>
+    <linearGradient id="bg" x1="68" y1="68" x2="1132" y2="832" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+</svg>

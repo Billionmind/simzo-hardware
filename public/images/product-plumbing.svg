@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0B1120"/>
+  <rect x="68" y="68" width="1064" height="764" rx="38" fill="url(#bg)" stroke="rgba(255,255,255,0.14)"/>
+  <rect x="182" y="200" width="86" height="356" rx="26" fill="#94A3B8"/>
+  <rect x="268" y="324" width="214" height="104" rx="28" fill="#CBD5E1"/>
+  <rect x="482" y="244" width="86" height="266" rx="26" fill="#94A3B8"/>
+  <circle cx="525" cy="556" r="54" fill="#E2E8F0"/>
+  <path d="M226 612C250 670 318 712 394 712C470 712 538 670 562 612H226Z" fill="#38BDF8"/>
+  <rect x="650" y="194" width="166" height="34" rx="17" fill="#38BDF8"/>
+  <rect x="650" y="256" width="320" height="18" rx="9" fill="#CBD5E1"/>
+  <rect x="650" y="294" width="264" height="18" rx="9" fill="#94A3B8"/>
+  <rect x="650" y="378" width="374" height="116" rx="24" fill="#0F172A" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="650" y="534" width="198" height="52" rx="26" fill="#38BDF8"/>
+  <text x="650" y="680" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="62" font-weight="700">Plumbing</text>
+  <defs>
+    <linearGradient id="bg" x1="68" y1="68" x2="1132" y2="832" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#13263A"/>
+    </linearGradient>
+  </defs>
+</svg>

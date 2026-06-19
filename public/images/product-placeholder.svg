@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0F172A"/>
+  <rect x="70" y="70" width="1060" height="760" rx="42" fill="url(#panel)" stroke="rgba(255,255,255,0.15)"/>
+  <rect x="130" y="150" width="470" height="520" rx="28" fill="#111827" stroke="rgba(249,115,22,0.35)"/>
+  <path d="M265 565L335 315H505L575 565H510L492 500H347L328 565H265ZM365 433H475L420 335L365 433Z" fill="#F8FAFC"/>
+  <rect x="660" y="190" width="390" height="34" rx="17" fill="#F97316"/>
+  <rect x="660" y="255" width="310" height="18" rx="9" fill="#CBD5E1" fill-opacity="0.9"/>
+  <rect x="660" y="292" width="250" height="18" rx="9" fill="#94A3B8" fill-opacity="0.75"/>
+  <rect x="660" y="380" width="320" height="118" rx="24" fill="#0B1120" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="660" y="530" width="190" height="54" rx="27" fill="#F97316"/>
+  <rect x="872" y="530" width="178" height="54" rx="27" fill="#1E293B" stroke="rgba(255,255,255,0.15)"/>
+  <circle cx="965" cy="668" r="110" fill="url(#glow)" fill-opacity="0.55"/>
+  <defs>
+    <linearGradient id="panel" x1="70" y1="70" x2="1130" y2="830" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(965 668) rotate(90) scale(110)">
+      <stop stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

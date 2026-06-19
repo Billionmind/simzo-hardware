@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0F172A"/>
+  <rect x="68" y="68" width="1064" height="764" rx="38" fill="url(#bg)" stroke="rgba(255,255,255,0.14)"/>
+  <rect x="174" y="196" width="392" height="394" rx="28" fill="#111827"/>
+  <path d="M288 520C288 436 356 368 440 368C524 368 592 436 592 520H288Z" fill="#F97316"/>
+  <rect x="332" y="270" width="216" height="118" rx="28" fill="#E2E8F0"/>
+  <path d="M340 520H548L516 610H372L340 520Z" fill="#FB7185"/>
+  <circle cx="264" cy="600" r="34" fill="#38BDF8"/>
+  <circle cx="336" cy="664" r="24" fill="#A3E635"/>
+  <rect x="650" y="194" width="112" height="34" rx="17" fill="#FB7185"/>
+  <rect x="650" y="256" width="326" height="18" rx="9" fill="#CBD5E1"/>
+  <rect x="650" y="294" width="252" height="18" rx="9" fill="#94A3B8"/>
+  <rect x="650" y="378" width="366" height="116" rx="24" fill="#0F172A" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="650" y="534" width="186" height="52" rx="26" fill="#FB7185"/>
+  <text x="650" y="680" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="62" font-weight="700">Paint</text>
+  <defs>
+    <linearGradient id="bg" x1="68" y1="68" x2="1132" y2="832" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+</svg>

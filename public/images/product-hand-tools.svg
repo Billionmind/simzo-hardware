@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#0F172A"/>
+  <rect x="68" y="68" width="1064" height="764" rx="38" fill="url(#bg)" stroke="rgba(255,255,255,0.14)"/>
+  <rect x="166" y="194" width="406" height="404" rx="28" fill="#1E293B"/>
+  <path d="M244 546L344 446L388 490L288 590L244 546Z" fill="#CBD5E1"/>
+  <path d="M344 446L436 354L500 418L408 510L344 446Z" fill="#F97316"/>
+  <path d="M452 534L516 470L548 502L484 566L452 534Z" fill="#94A3B8"/>
+  <rect x="292" y="586" width="170" height="34" rx="17" fill="#E2E8F0"/>
+  <rect x="650" y="194" width="176" height="34" rx="17" fill="#F97316"/>
+  <rect x="650" y="256" width="328" height="18" rx="9" fill="#CBD5E1"/>
+  <rect x="650" y="294" width="270" height="18" rx="9" fill="#94A3B8"/>
+  <rect x="650" y="378" width="372" height="116" rx="24" fill="#0F172A" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="650" y="534" width="206" height="52" rx="26" fill="#F97316"/>
+  <text x="650" y="680" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="62" font-weight="700">Hand Tools</text>
+  <defs>
+    <linearGradient id="bg" x1="68" y1="68" x2="1132" y2="832" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+  </defs>
+</svg>

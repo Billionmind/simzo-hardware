@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#111827"/>
+  <rect x="68" y="68" width="1064" height="764" rx="38" fill="url(#bg)" stroke="rgba(255,255,255,0.14)"/>
+  <rect x="132" y="162" width="438" height="492" rx="28" fill="#1F2937"/>
+  <rect x="182" y="238" width="120" height="120" rx="18" fill="#475569"/>
+  <rect x="320" y="238" width="120" height="120" rx="18" fill="#64748B"/>
+  <rect x="458" y="238" width="62" height="120" rx="18" fill="#94A3B8"/>
+  <rect x="182" y="382" width="338" height="208" rx="24" fill="#334155"/>
+  <rect x="650" y="194" width="214" height="34" rx="17" fill="#F97316"/>
+  <rect x="650" y="256" width="318" height="18" rx="9" fill="#CBD5E1"/>
+  <rect x="650" y="294" width="258" height="18" rx="9" fill="#94A3B8"/>
+  <rect x="650" y="378" width="370" height="116" rx="24" fill="#0F172A" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="650" y="534" width="214" height="52" rx="26" fill="#F97316"/>
+  <text x="650" y="680" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="62" font-weight="700">Service Category</text>
+  <defs>
+    <linearGradient id="bg" x1="68" y1="68" x2="1132" y2="832" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1F2937"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+  </defs>
+</svg>

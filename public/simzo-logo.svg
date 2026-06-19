@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 160" fill="none" role="img" aria-labelledby="simzoLogoTitle simzoLogoDesc">
+  <title id="simzoLogoTitle">SIMZO Hardware logo</title>
+  <desc id="simzoLogoDesc">SIMZO HARDWARE wordmark with a navy and gold hardware-inspired icon.</desc>
+  <rect width="520" height="160" rx="28" fill="white"/>
+  <g transform="translate(24 20)">
+    <path d="M60 4L104.167 29.5V80.5L60 106L15.833 80.5V29.5L60 4Z" fill="#E2B347"/>
+    <path d="M60 16L93.25 35.25V74.75L60 94L26.75 74.75V35.25L60 16Z" fill="#17365D"/>
+    <path d="M50.5 29V55.4L60 62.8L69.5 55.4V29H77.5V58.9L60 72L42.5 58.9V29H50.5Z" fill="#E2B347"/>
+    <path d="M73.5 76H46.5C36.2827 76 28 84.2827 28 94.5V106H92V94.5C92 84.2827 83.7173 76 73.5 76Z" fill="#17365D"/>
+  </g>
+  <text x="162" y="92" fill="#17365D" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="54" font-weight="900" letter-spacing="2">SIMZO</text>
+  <text x="162" y="128" fill="#8B6C1A" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="5.5">HARDWARE</text>
+  <path d="M162 140H485" stroke="#E2B347" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-labelledby="simzoMarkTitle simzoMarkDesc">
+  <title id="simzoMarkTitle">SIMZO Hardware mark</title>
+  <desc id="simzoMarkDesc">A navy and gold SIMZO Hardware icon with a hexagonal nut and wrench motif.</desc>
+  <rect width="120" height="120" rx="28" fill="white"/>
+  <g transform="translate(12 12)">
+    <path d="M48 2L83.5 22.5V63.5L48 84L12.5 63.5V22.5L48 2Z" fill="#E2B347"/>
+    <path d="M48 12L74.5 27.25V58.75L48 74L21.5 58.75V27.25L48 12Z" fill="#17365D"/>
+    <path d="M40.5 22.5V44.2L47.9 49.8L55.3 44.2V22.5H61.8V47.4L47.9 57.8L34 47.4V22.5H40.5Z" fill="#E2B347"/>
+    <path d="M58 60.5H38C30.8203 60.5 25 66.3203 25 73.5V82H71V73.5C71 66.3203 65.1797 60.5 58 60.5Z" fill="#17365D"/>
+  </g>
+</svg>
